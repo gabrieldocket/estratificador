@@ -1,0 +1,40 @@
+# Environments and secrets
+.env
+.env.*
+venv/
+.venv/
+
+# Python cache and compiled artifacts
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+
+# Packaging / build outputs
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Tool caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Project data folders
+data/
+output/
+cache/
+
+# Logs
+logs/
+*.log
+
+# OS-specific clutter
+.DS_Store
+Thumbs.db
